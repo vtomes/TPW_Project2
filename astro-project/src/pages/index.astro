@@ -1,4 +1,8 @@
 ---
+import Header from "../components/Header.astro";
+import Sidebar from "../components/Sidebar.astro";
+import MainView from "../components/MainView.astro";
+import GlobalStyles from "../components/GlobalStyles.astro";
 ---
 
 <html lang="en">
@@ -9,8 +13,25 @@
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro</title>
+		<GlobalStyles></GlobalStyles>
 	</head>
 	<body>
-		<h1>Astro</h1>
+		<div class="grid">
+			<Header></Header>
+			<Sidebar></Sidebar>
+			<MainView></MainView>
+		</div>
 	</body>
 </html>
+
+<style>
+	.grid {
+		height: 100dvh;
+		display: grid;
+		grid-template-columns: 200px 1fr;
+		grid-template-rows: 60px auto;
+		grid-template-areas:
+			"header header"
+			"sidebar main-view";
+	}
+</style>

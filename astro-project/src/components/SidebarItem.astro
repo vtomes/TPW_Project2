@@ -1,0 +1,109 @@
+---
+const { id, value, cssClass } = Astro.props;
+
+---
+
+<li class:list={["item", cssClass]}>
+    <div class="item__grid">
+        <input type="button" value={value} class="item__button">
+        <input type="button" class="item__arrow">
+    </div>
+    <ul class="item__submenu">
+        <slot />
+    </ul>
+</li>
+
+
+<style>
+    .item {
+        padding-left: 5px;
+        margin-top: 5px;
+        height: auto;
+        }
+
+    .item__grid {
+        display: grid;
+    }
+
+    .item__grid > * {
+        grid-row-start: 1;
+        grid-column-start: 1;
+    }
+
+    .item--normal > .item__grid > .item__button {
+        border-radius: 5px;
+        border: 1px solid black;
+        background-color: #33597c;
+        margin-right: 3px;
+        height: 25px;
+        margin-left: 10px;
+        text-align: left;
+        padding-left: 5px;
+        font-size: medium;
+        color: aliceblue;
+    }
+
+    .item--normal > .item__grid > .item__button:hover {
+        background-color: #6786a3;
+    }
+
+    .item--normal > .item__grid > .item__arrow {
+        display: none;
+    }
+
+    .item--dropdown > .item__grid > .item__button {
+        border-radius: 5px;
+        border: 1px solid black;
+        background-color: #2e4c68;
+        height: 25px;
+        margin-right: 3px;
+        text-align: left;
+        padding-left: 5px;
+        font-size: large;
+        font-weight: bold;
+        color: aliceblue;
+    }
+
+    .item__arrow {
+        background-image: url("/arrow.png");
+        background-size: cover;
+        background-color: transparent;
+        border: none;
+        height: 18px;
+        width: 18px;
+        justify-self: end;
+        align-self: center;
+        margin-right: 5%;
+    }
+
+    .item__arrow:hover {
+        background-image: url("/arrow_white.png");
+    }
+
+    .item__submenu {
+        display: none;
+    }
+
+    .item__submenu--open {
+        display: block;
+    }
+</style>
+
+<script>
+    const arrowButtons = document.querySelectorAll<HTMLElement>(".item__arrow");
+    for (const arrow of arrowButtons) {
+        arrow.addEventListener("click", function () {
+            toggleSubmenu(arrow);
+            if (arrow.style.transform == "") {
+                arrow.style.transform = "rotate(90deg)";
+            } else {
+                arrow.style.transform = "";
+            }
+        });
+    }
+    function toggleSubmenu(arrow: Element) {
+        const grid = arrow.parentElement;
+        const submenu = grid?.nextElementSibling;
+        submenu?.classList.toggle("item__submenu--open");
+    }
+</script>
