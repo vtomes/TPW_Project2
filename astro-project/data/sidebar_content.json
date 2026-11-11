@@ -1,0 +1,29 @@
+[
+    {
+        "title": "cars",
+        "type": "dropdown",
+        "children": [
+            { "title": "Porsche 911", "type": "normal" },
+            { "title": "Ford GT", "type": "normal" },
+            { "title": "Ferrari F40", "type": "normal" },
+            { "title": "Lancia Delta", "type": "normal" },
+            {
+                "title": "Economy cars",
+                "type": "dropdown",
+                "children": [
+                    { "title": "Suzuki Swift", "type": "normal" },
+                    { "title": "Ford Fiesta", "type": "normal" }
+                ]
+            }
+        ]
+    },
+    {
+        "title": "motorcycles",
+        "type": "dropdown",
+        "children": [
+            { "title": "Suzuki Hayabusa", "type": "normal" },
+            { "title": "Kawasaki Ninja H2R", "type": "normal" },
+            { "title": "Honda Goldwing", "type": "normal" }
+        ]
+    }
+]

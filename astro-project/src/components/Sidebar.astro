@@ -1,31 +1,22 @@
 ---
-import SidebarItem from "./SidebarItem.astro";
+import SidebarMenu from "./SidebarMenu.astro";
+import { getCollection } from "astro:content";
+
+const sidebarData = await getCollection("sidebar");
+const menuItems = sidebarData[0]?.data || [];
 ---
 
 <aside>
     <ul>
-        <SidebarItem value="Cars" cssClass="item--dropdown">
-            <SidebarItem value="Porsche 911" cssClass="item--normal"></SidebarItem>
-            <SidebarItem value="Ford GT" cssClass="item--normal"></SidebarItem>
-            <SidebarItem value="Ferrari F40" cssClass="item--normal"></SidebarItem>
-            <SidebarItem value="Lancia Delta Integrale" cssClass="item--normal"></SidebarItem>
-            <SidebarItem value="Economy cars" cssClass="item--dropdown">
-                <SidebarItem value="Suzuki Swift" cssClass="item--normal"></SidebarItem>
-                <SidebarItem value="Ford Fiesta" cssClass="item--normal"></SidebarItem>
-            </SidebarItem>
-        </SidebarItem>
-        <SidebarItem value="Motorcycles" cssClass="item--dropdown">
-            <SidebarItem value="Suzuki Hayabusa" cssClass="item--normal"></SidebarItem>
-            <SidebarItem value="Kawasaki Ninja H2R" cssClass="item--normal"></SidebarItem>
-            <SidebarItem value="Honda Goldwing" cssClass="item--normal"></SidebarItem>
-        </SidebarItem>
+        <SidebarMenu items={menuItems} />
+        <slot />
     </ul>
 </aside>
 
 <style>
     aside {
         grid-area: sidebar;
-        background-color: #cc6666;
+        background-color: var(--color-secondary);
     }
 
     aside ul {
