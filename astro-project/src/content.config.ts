@@ -2,7 +2,7 @@ import { defineCollection } from 'astro:content';
 import { glob, file } from 'astro/loaders';
 
 const wiki = defineCollection({
-    loader: glob({ base: './data', pattern: '**/*.md' }),
+    loader: glob({ base: './data/content', pattern: '**/*.md' }),
 })
 
 const sidebar = defineCollection({
