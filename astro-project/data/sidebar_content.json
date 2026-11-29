@@ -1,6 +1,6 @@
 [
     {
-        "title": "cars",
+        "title": "Cars",
         "type": "dropdown",
         "children": [
             { "title": "Porsche 911", "type": "normal" },
@@ -11,14 +11,22 @@
                 "title": "Economy cars",
                 "type": "dropdown",
                 "children": [
-                    { "title": "Suzuki Swift", "type": "normal" },
-                    { "title": "Ford Fiesta", "type": "normal" }
+                    { "title": "Ford Ka", "type": "normal" },
+                    { "title": "Ford Fiesta", "type": "normal" },
+                    {
+                        "title": "Japanese",
+                        "type": "dropdown",
+                        "children": [
+                            { "title": "Suzuki Swift", "type": "normal" },
+                            { "title": "Honda Fit", "type": "normal" }
+                        ]
+                    }
                 ]
             }
         ]
     },
     {
-        "title": "motorcycles",
+        "title": "Motorcycles",
         "type": "dropdown",
         "children": [
             { "title": "Suzuki Hayabusa", "type": "normal" },

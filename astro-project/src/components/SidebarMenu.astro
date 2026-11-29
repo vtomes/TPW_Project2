@@ -22,7 +22,9 @@ const { items } = Astro.props;
         cssClass={"item--" + item.type}
     >
         {item.children && item.children.length > 0 && (
-            <SidebarMenu items={item.children} />
+            <SidebarMenu
+                items={item.children}
+            />
         )}
     </SidebarItem>
 ))}

@@ -16,20 +16,20 @@ import GlobalStyles from "../components/GlobalStyles.astro";
 		<GlobalStyles></GlobalStyles>
 	</head>
 	<body>
-		<div class="grid">
+		<div class="grid-layout">
 			<Header></Header>
 			<Sidebar>
 				<div></div>
 			</Sidebar>
 			<MainView>
-				<input type="button" id="test_button" value="Load data">
+				
 			</MainView>
 		</div>
 	</body>
 </html>
 
 <style>
-	.grid {
+	.grid-layout {
 		height: 100dvh;
 		display: grid;
 		grid-template-columns: 200px 1fr;
@@ -39,17 +39,3 @@ import GlobalStyles from "../components/GlobalStyles.astro";
 			"sidebar main-view";
 	}
 </style>
-
-<script>
-	const button = document.getElementById("test_button");
-	button?.addEventListener("click", addContent);
-
-	function addContent() {
-		var cssClass = "\"item--normal\"";
-		var value = "\"Cars\"";
-
-		const sidebar_content = document.getElementById("sidebar_content");
-		const sidebar_entry = document.createElement("SidebarItem");
-		sidebar_content?.appendChild(sidebar_entry);
-	}
-</script>

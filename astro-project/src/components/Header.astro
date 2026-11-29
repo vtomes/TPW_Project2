@@ -1,13 +1,13 @@
 ---
 ---
 
-<header>
-    <h2>Petrolwiki</h2>
-    <img src="/placeholder.png" alt="">
+<header class="header">
+    <h2 class="header__title">Petrolwiki</h2>
+    <img src="/placeholder.png" alt="" class="header__logo" />
 </header>
 
 <style>
-    header {
+    .header {
         display: flex;
         justify-content: space-between;
         align-items: center;
@@ -15,12 +15,12 @@
         background-color: var(--color-primary);
     }
 
-    header img {
-        height: 50px;
-        margin-right: 30px;
+    .header__title {
+        margin-left: 30px;
     }
 
-    h2 {
-        margin-left: 30px;
+    .header__logo {
+        height: 50px;
+        margin-right: 30px;
     }
 </style>

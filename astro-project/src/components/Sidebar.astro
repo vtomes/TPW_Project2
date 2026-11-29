@@ -6,20 +6,21 @@ const sidebarData = await getCollection("sidebar");
 const menuItems = sidebarData[0]?.data || [];
 ---
 
-<aside>
-    <ul>
+<aside class="sidebar">
+    <ul class="sidebar__list">
         <SidebarMenu items={menuItems} />
         <slot />
     </ul>
 </aside>
 
 <style>
-    aside {
+    .sidebar {
         grid-area: sidebar;
-        background-color: var(--color-secondary);
+        background-color: var(--color-bg-accent);
     }
 
-    aside ul {
+    .sidebar__list {
         list-style: none;
+        padding-left: 5px;
     }
 </style>

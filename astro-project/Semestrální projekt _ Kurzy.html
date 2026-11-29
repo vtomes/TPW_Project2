@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html  dir="ltr" lang="cs" xml:lang="cs">
+<head>
+    <title>Semestrální projekt | Kurzy</title>
+    <link rel="shortcut icon" href="https://kurzy.uhk.cz/pluginfile.php/1/theme_boost_union/favicon/64x64/1795143496/moodle.ico" />
+    <style type="text/css">.admin_settingspage_tabs_with_tertiary .dropdown-toggle { font-size: 1.875rem !important; }
+h2:has(+ .admin_settingspage_tabs_with_tertiary) { display: none; }</style><meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<meta name="keywords" content="moodle, Semestrální projekt | Kurzy" />
+<link rel="stylesheet" type="text/css" href="https://kurzy.uhk.cz/theme/yui_combo.php?rollup/3.18.1/yui-moodlesimple-min.css" /><script id="firstthemesheet" type="text/css">/** Required in order to fix style inclusion problems in IE with YUI **/</script><link rel="stylesheet" type="text/css" href="https://kurzy.uhk.cz/theme/styles.php/boost_union/1795143496_1/all" />
+<link rel="stylesheet" type="text/css" href="https://kurzy.uhk.cz/mod/book/tool/print/print.css" />
+<script>
+//<![CDATA[
+var M = {}; M.yui = {};
+M.pageloadstarttime = new Date();
+M.cfg = {"wwwroot":"https:\/\/kurzy.uhk.cz","apibase":"https:\/\/kurzy.uhk.cz\/r.php\/api","homeurl":{},"sesskey":"3nDxZrWhGG","sessiontimeout":"3600","sessiontimeoutwarning":1200,"themerev":"1795143496","slasharguments":1,"theme":"boost_union","iconsystemmodule":"core\/icon_system_fontawesome","jsrev":"1795143496","admin":"admin","svgicons":true,"usertimezone":"Evropa\/Praha","language":"cs","courseId":10006,"courseContextId":576502,"contextid":576508,"contextInstanceId":373864,"langrev":1795318621,"templaterev":"1795143496","siteId":1,"userId":19016};var yui1ConfigFn = function(me) {if(/-skin|reset|fonts|grids|base/.test(me.name)){me.type='css';me.path=me.path.replace(/\.js/,'.css');me.path=me.path.replace(/\/yui2-skin/,'/assets/skins/sam/yui2-skin')}};
+var yui2ConfigFn = function(me) {var parts=me.name.replace(/^moodle-/,'').split('-'),component=parts.shift(),module=parts[0],min='-min';if(/-(skin|core)$/.test(me.name)){parts.pop();me.type='css';min=''}
+if(module){var filename=parts.join('-');me.path=component+'/'+module+'/'+filename+min+'.'+me.type}else{me.path=component+'/'+component+'.'+me.type}};
+YUI_config = {"debug":false,"base":"https:\/\/kurzy.uhk.cz\/lib\/yuilib\/3.18.1\/","comboBase":"https:\/\/kurzy.uhk.cz\/theme\/yui_combo.php?","combine":true,"filter":null,"insertBefore":"firstthemesheet","groups":{"yui2":{"base":"https:\/\/kurzy.uhk.cz\/lib\/yuilib\/2in3\/2.9.0\/build\/","comboBase":"https:\/\/kurzy.uhk.cz\/theme\/yui_combo.php?","combine":true,"ext":false,"root":"2in3\/2.9.0\/build\/","patterns":{"yui2-":{"group":"yui2","configFn":yui1ConfigFn}}},"moodle":{"name":"moodle","base":"https:\/\/kurzy.uhk.cz\/theme\/yui_combo.php?m\/1795143496\/","combine":true,"comboBase":"https:\/\/kurzy.uhk.cz\/theme\/yui_combo.php?","ext":false,"root":"m\/1795143496\/","patterns":{"moodle-":{"group":"moodle","configFn":yui2ConfigFn}},"filter":null,"modules":{"moodle-core-handlebars":{"condition":{"trigger":"handlebars","when":"after"}},"moodle-core-maintenancemodetimer":{"requires":["base","node"]},"moodle-core-blocks":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification"]},"moodle-core-lockscroll":{"requires":["plugin","base-build"]},"moodle-core-dragdrop":{"requires":["base","node","io","dom","dd","event-key","event-focus","moodle-core-notification"]},"moodle-core-chooserdialogue":{"requires":["base","panel","moodle-core-notification"]},"moodle-core-event":{"requires":["event-custom"]},"moodle-core-notification":{"requires":["moodle-core-notification-dialogue","moodle-core-notification-alert","moodle-core-notification-confirm","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-core-notification-dialogue":{"requires":["base","node","panel","escape","event-key","dd-plugin","moodle-core-widget-focusafterclose","moodle-core-lockscroll"]},"moodle-core-notification-alert":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-confirm":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-exception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-notification-ajaxexception":{"requires":["moodle-core-notification-dialogue"]},"moodle-core-actionmenu":{"requires":["base","event","node-event-simulate"]},"moodle-core_availability-form":{"requires":["base","node","event","event-delegate","panel","moodle-core-notification-dialogue","json"]},"moodle-course-util":{"requires":["node"],"use":["moodle-course-util-base"],"submodules":{"moodle-course-util-base":{},"moodle-course-util-section":{"requires":["node","moodle-course-util-base"]},"moodle-course-util-cm":{"requires":["node","moodle-course-util-base"]}}},"moodle-course-management":{"requires":["base","node","io-base","moodle-core-notification-exception","json-parse","dd-constrain","dd-proxy","dd-drop","dd-delegate","node-event-delegate"]},"moodle-course-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-course-coursebase","moodle-course-util"]},"moodle-course-categoryexpander":{"requires":["node","event-key"]},"moodle-form-dateselector":{"requires":["base","node","overlay","calendar"]},"moodle-form-shortforms":{"requires":["node","base","selector-css3"]},"moodle-question-searchform":{"requires":["base","node"]},"moodle-question-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-availability_completion-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_date-form":{"requires":["base","node","event","io","moodle-core_availability-form"]},"moodle-availability_grade-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_group-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_grouping-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-availability_profile-form":{"requires":["base","node","event","moodle-core_availability-form"]},"moodle-mod_assign-history":{"requires":["node","transition"]},"moodle-mod_attendance-groupfilter":{"requires":["base","node"]},"moodle-mod_quiz-autosave":{"requires":["base","node","event","event-valuechange","node-event-delegate","io-form","datatype-date-format"]},"moodle-mod_quiz-util":{"requires":["node","moodle-core-actionmenu"],"use":["moodle-mod_quiz-util-base"],"submodules":{"moodle-mod_quiz-util-base":{},"moodle-mod_quiz-util-slot":{"requires":["node","moodle-mod_quiz-util-base"]},"moodle-mod_quiz-util-page":{"requires":["node","moodle-mod_quiz-util-base"]}}},"moodle-mod_quiz-dragdrop":{"requires":["base","node","io","dom","dd","dd-scroll","moodle-core-dragdrop","moodle-core-notification","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-base","moodle-mod_quiz-util-page","moodle-mod_quiz-util-slot","moodle-course-util"]},"moodle-mod_quiz-quizbase":{"requires":["base","node"]},"moodle-mod_quiz-toolboxes":{"requires":["base","node","event","event-key","io","moodle-mod_quiz-quizbase","moodle-mod_quiz-util-slot","moodle-core-notification-ajaxexception"]},"moodle-mod_quiz-modform":{"requires":["base","node","event"]},"moodle-mod_quiz-questionchooser":{"requires":["moodle-core-chooserdialogue","moodle-mod_quiz-util","querystring-parse"]},"moodle-message_airnotifier-toolboxes":{"requires":["base","node","io"]},"moodle-editor_atto-rangy":{"requires":[]},"moodle-editor_atto-editor":{"requires":["node","transition","io","overlay","escape","event","event-simulate","event-custom","node-event-html5","node-event-simulate","yui-throttle","moodle-core-event","moodle-core-notification-dialogue","moodle-editor_atto-rangy","handlebars","timers","querystring-stringify"]},"moodle-editor_atto-plugin":{"requires":["node","base","escape","event","event-outside","handlebars","event-custom","timers","moodle-editor_atto-menu"]},"moodle-editor_atto-menu":{"requires":["moodle-core-notification-dialogue","node","event","event-custom"]},"moodle-report_eventlist-eventfilter":{"requires":["base","event","node","node-event-delegate","datatable","autocomplete","autocomplete-filters"]},"moodle-report_loglive-fetchlogs":{"requires":["base","event","node","io","node-event-delegate"]},"moodle-gradereport_history-userselector":{"requires":["escape","event-delegate","event-key","handlebars","io-base","json-parse","moodle-core-notification-dialogue"]},"moodle-qbank_editquestion-chooser":{"requires":["moodle-core-chooserdialogue"]},"moodle-tool_lp-dragdrop-reorder":{"requires":["moodle-core-dragdrop"]},"moodle-assignfeedback_editpdf-editor":{"requires":["base","event","node","io","graphics","json","event-move","event-resize","transition","querystring-stringify-simple","moodle-core-notification-dialog","moodle-core-notification-alert","moodle-core-notification-warning","moodle-core-notification-exception","moodle-core-notification-ajaxexception"]},"moodle-atto_accessibilitychecker-button":{"requires":["color-base","moodle-editor_atto-plugin"]},"moodle-atto_accessibilityhelper-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_align-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_bold-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_charmap-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_clear-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_collapse-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emojipicker-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_emoticon-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_equation-button":{"requires":["moodle-editor_atto-plugin","moodle-core-event","io","event-valuechange","tabview","array-extras"]},"moodle-atto_fullscreen-button":{"requires":["event-resize","moodle-editor_atto-plugin"]},"moodle-atto_h5p-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_html-beautify":{},"moodle-atto_html-codemirror":{"requires":["moodle-atto_html-codemirror-skin"]},"moodle-atto_html-button":{"requires":["promise","moodle-editor_atto-plugin","moodle-atto_html-beautify","moodle-atto_html-codemirror","event-valuechange"]},"moodle-atto_image-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_indent-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_italic-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_link-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_managefiles-usedfiles":{"requires":["node","escape"]},"moodle-atto_managefiles-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_media-button":{"requires":["moodle-editor_atto-plugin","moodle-form-shortforms"]},"moodle-atto_noautolink-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_orderedlist-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_recordrtc-recording":{"requires":["moodle-atto_recordrtc-button"]},"moodle-atto_recordrtc-button":{"requires":["moodle-editor_atto-plugin","moodle-atto_recordrtc-recording"]},"moodle-atto_rtl-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_strike-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_subscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_superscript-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_table-button":{"requires":["moodle-editor_atto-plugin","moodle-editor_atto-menu","event","event-valuechange"]},"moodle-atto_title-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_underline-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_undo-button":{"requires":["moodle-editor_atto-plugin"]},"moodle-atto_unorderedlist-button":{"requires":["moodle-editor_atto-plugin"]}}},"gallery":{"name":"gallery","base":"https:\/\/kurzy.uhk.cz\/lib\/yuilib\/gallery\/","combine":true,"comboBase":"https:\/\/kurzy.uhk.cz\/theme\/yui_combo.php?","ext":false,"root":"gallery\/1795143496\/","patterns":{"gallery-":{"group":"gallery"}}}},"modules":{"core_filepicker":{"name":"core_filepicker","fullpath":"https:\/\/kurzy.uhk.cz\/lib\/javascript.php\/1795143496\/repository\/filepicker.js","requires":["base","node","node-event-simulate","json","async-queue","io-base","io-upload-iframe","io-form","yui2-treeview","panel","cookie","datatable","datatable-sort","resize-plugin","dd-plugin","escape","moodle-core_filepicker","moodle-core-notification-dialogue"]},"core_comment":{"name":"core_comment","fullpath":"https:\/\/kurzy.uhk.cz\/lib\/javascript.php\/1795143496\/comment\/comment.js","requires":["base","io-base","node","json","yui2-animation","overlay","escape"]}},"logInclude":[],"logExclude":[],"logLevel":null};
+M.yui.loader = {modules: {}};
+
+//]]>
+</script>
+
+<meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body  id="page-mod-book-print" class="format-topics  path-mod path-mod-book gecko dir-ltr lang-cs yui-skin-sam yui3-skin-sam kurzy-uhk-cz pagelayout-embedded course-10006 context-576508 cmid-373864 cm-type-book category-324 theme theme_boost-union-footerbuttondesktop">
+<div class="toast-wrapper mx-auto py-0 fixed-top" role="status" aria-live="polite"></div>
+
+<div>
+    <a class="sr-only sr-only-focusable" href="#maincontent">Přejít k hlavnímu obsahu</a>
+</div><script src="https://kurzy.uhk.cz/lib/javascript.php/1795143496/lib/polyfills/polyfill.js"></script>
+<script src="https://kurzy.uhk.cz/theme/yui_combo.php?rollup/3.18.1/yui-moodlesimple-min.js"></script><script src="https://kurzy.uhk.cz/lib/javascript.php/1795143496/lib/javascript-static.js"></script>
+<script>
+//<![CDATA[
+document.body.className += ' jsenabled';
+//]]>
+</script>
+
+
+<div id="page" >
+    <section class="embedded-main">
+            <span id="maincontent" tabindex="-1"></span>
+            <div class="activity-header" data-for="page-activity-header"></div>
+        <div role="main"><div class="book p-4">
+    <div class="text-end"><a onclick="window.print();return false;" class="hidden-print" href="#"><img class="icon icon" alt="Vytisknout celou knihu" title="Vytisknout celou knihu" src="https://kurzy.uhk.cz/theme/image.php/boost_union/booktool_print/1795143496/book" />Vytisknout celou knihu</a></div>
+    <div class="text-center pb-3 book_title"><h1>Semestrální projekt</h1></div>
+    <div class="book_info w-100 pt-6 d-inline-block">
+        <div class="w-50 float-start">
+            <table>
+                <tr>
+                    <td>
+                        Stránky:
+                    </td>
+                    <td class="ps-3">
+                        <a href="https://kurzy.uhk.cz">Vítejte v kurzech UHK!</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Kurz:
+                    </td>
+                    <td class="ps-3">
+                        Technologie pro publikování na Webu I KIT/TPW1A (2026/27, ZS)
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Kniha:
+                    </td>
+                    <td class="ps-3">
+                        Semestrální projekt
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div class="w-50 float-start">
+            <table class="float-end">
+                <tr>
+                    <td>
+                        Vytiskl(a):
+                    </td>
+                    <td class="ps-3">
+                        Vojtěch Tomeš
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        Datum:
+                    </td>
+                    <td class="ps-3">
+                        pondělí, 23. listopadu 2026, 08.35
+                    </td>
+                </tr>
+            </table>
+        </div>
+    </div>
+    <div class="w-100">
+        <div class="py-5"><div class="book_toc_numbered"><a name="toc"></a><h2 class="text-center pb-5">Obsah</h2><ul><li><a title="1. Zadání projektu" class="font-weight-bold text-decoration-none" href="#ch30100">1. Zadání projektu</a></li><li><a title="2. Pravidla hodnocení" class="font-weight-bold text-decoration-none" href="#ch30102">2. Pravidla hodnocení</a></li></ul></div></div>
+    </div>
+    <div class="w-100">
+            <div class="pb-5">
+            <div class="book_chapter pt-3" id="ch30100"><h2 class="text-center pb-5">1. Zadání projektu</h2><h4>Název projektu</h4>
+<p>Komponentový SSG Web</p>
+<h4>Cíl projektu</h4>
+<p>Cílem projektu je ověřit schopnost studenta samostatně navrhnout a implementovat moderní webové rozhraní na základě požadavků zadavatele s důrazem na komponentový přístup.</p>
+<p>Student prokáže praktickou znalost standardních postupů vývoje webu: tvorbu sémantického HTML5 kódu, responzivní design (Mobile-First), organizaci stylů pomocí CSS tokenů, kaskádových vrstev (<code>@layer</code>) a BEM metodiky.</p>
+<p>Součástí cíle je také ověření základní schopnosti práce se Static Site Generatorem (SSG), a to konkrétně skládání stránek ze znovupoužitelných komponent a propojování šablon se strukturovanými JSON daty.</p>
+<h4>Bodování</h4>
+<p>Celkem <strong>20 bodů</strong> (minimální hranice pro úspěšné absolvování <strong>12 bodů</strong>).</p>
+<h4>Termín odevzdání</h4>
+<p>pátek 4. prosince 2026, 23:59:59</p>
+<h4>Požadavky na vypracování</h4>
+<h4>Zadání a popis úlohy</h4>
+<p>Každý student si volí <strong>vlastní téma</strong> statického webu zaměřeného na prezentaci strukturovaného obsahu (např. odborný magazín, dokumentační wiki, vzdělávací portál, katalog kurzů apod.).</p>
+<p>Projekt bude zpracován v prostředí zvoleného SSG nástroje a bude respektovat níže uvedené požadavky na strukturu, responzivitu, přístupnost a architekturu kódu.</p>
+<p>Součástí projektu je i dokumentace (<a href="https://kurzy.uhk.cz/pluginfile.php/576508/mod_book/chapter/30100/dokumentace-projektu.docx">šablona ke stažení</a>).</p>
+<h4>Technologické vymezení</h4>
+<h5>Obecná pravidla pro výběr technologií</h5>
+<p><strong>Co obecně NELZE:</strong> Výsledný projekt nesmí být koncipován jako Single Page Application (SPA), kde se veškerý obsah generuje až na klientovi přes JavaScript, ani jako aplikace vyžadující pro svůj chod serverový runtime (SSR – Server-Side Rendering). Výstupem projektu musí být vždy předgenerovaný statický web (Static Site Generation / SSG nebo Multi-Page HTML).</p>
+<p><strong>Co obecně LZE:</strong> Libovolný nástroj, šablonovací systém nebo SSG generátor (např. Astro, Eleventy, Hugo, Vite MPA, Jekyll), který dokáže vygenerovat čisté, sémantické a přístupné statické HTML/CSS stránky skládané z komponent.</p>
+<p><strong>Neuvedené technologie:</strong> Pokud student plánuje použít jakoukoliv jinou technologii, framework nebo build tool, který není výslovně uveden v seznamu doporučených ani zakázaných technologií, <strong>je povinností studenta tuto volbu předem konzultovat s vyučujícím</strong>. Požadavky na projekt mohou být v takovém případě individuálně upraveny tak, aby odpovídaly zvolenému nástroji, ale zároveň plně zachovaly hlavní cíl projektu.</p>
+<h4>VARIANTA A: Standardní Tech-Stack (Doporučená)</h4>
+<p>Tato varianta staví na moderních nativních webových standardech a čistém zápisu stylů.</p>
+<h5>Doporučené technologie</h5>
+<ul>
+<li>Framework / SSG: Astro (případně Eleventy, Hugo, Vite MPA).</li>
+<li>Jazyky &amp; Styly: HTML5, CSS3, moderní Vanilla JavaScript (ES6+). </li>
+<li>CSS nástroje: Native CSS Variables (<code>:root</code>), Native CSS Layers (<code>@layer</code>), Native Container Queries (<code>@container</code>).</li>
+<li>Data: Lokální JSON soubory pro strukturovaný obsah. </li>
+</ul>
+<h5>Zakázané technologie pro Variantu A</h5>
+<ul>
+<li>CSS Frameworky: Tailwind CSS, Bootstrap, Bulma atd. (cílem je ověřit psaní vlastního CSS, BEM a CSS vrstev). </li>
+<li>Klientské JS Frameworky jako SPA: React, Vue, Svelte jako primární rendering engine. </li>
+<li>CSS Preprocesory: Sass, SCSS, Less. </li>
+</ul>
+<h5>Požadavky na projekt (Varianta A)</h5>
+<ul>
+<li>Komponenty a variabilita: Vytvoření minimálně 5 samostatných, opakovaně použitelných UI komponent s využitím modifikátorů (např. karta obsahu, tlačítko, hero banner, akordeon, navigace). </li>
+<li>Datová vrstva: Načítání dynamického obsahu ze strukturovaného <code>.json</code> souboru do komponent přes props / šablonovací logiku.</li>
+<li>CSS Architektura:
+<ul>
+<li>Využití kaskádových vrstev (<code>@layer reset, tokens, base,
+          components, utilities;</code>).</li>
+<li>Definice CSS proměnných / Design Tokens v <code>:root</code> pro barvy, typografii a mezery.</li>
+<li>Důsledné dodržení BEM metodiky pro pojmenování tříd.</li>
+</ul>
+</li>
+<li>Layout a Responzivita:
+<ul>
+<li>Mobilní navigace (rozbalovací/hamburger). </li>
+<li>Využití CSS Flexboxu a CSS Gridu pro rozvržení stránek.</li>
+<li>Aplikace CSS Container Queries (<code>@container</code>) alespoňn u jedné hlavní komponenty.</li>
+</ul>
+</li>
+<li>Kvalita a Přístupnost:
+<ul>
+<li>Sémantický HTML5 kód (<code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;details&gt;</code>).</li>
+<li>Dodržení přístupnosti (viditelný <code>:focus-visible</code>, kontrast barev, atributy <code>alt</code> a ARIA).</li>
+<li>Kód bez kritických chyb ve W3C validátorech.</li>
+</ul>
+</li>
+</ul>
+<h4>VARIANTA B: Pokročilý Tech-Stack </h4>
+<p>Studentům, kteří již s vývojem mají zkušenosti, se umožňuje použít technologie ze zakázaného seznamu Variant A (např. React/Vue/Svelte komponenty uvnitř SSG, Tailwind CSS nebo SCSS).</p>
+<p>Požadavky na projekt jsou v tomto případě formulovány jinak.</p>
+<h5>Upravené požadavky na projekt (Varianta B)</h5>
+<ul>
+<li>Komponentová architektura &amp; Islands Architecture:
+<ul>
+<li>Integrace UI knihovny (React / Vue / Svelte) do SSG prostředí (např. Astro Islands). </li>
+<li>Nejméně 2 komponenty musí obsahovat složitější klientskou logiku a stav (State Management, např. pokročilá interaktivní filtrace dat z JSONu v reálném čase, vyhledávání bez přenačtení stránky nebo přepínač zobrazení mřížky/seznamu). </li>
+</ul>
+</li>
+<li>Pokročilý Styling &amp; Design Tokens:
+<ul>
+<li>Při použití Tailwind CSS: Povinná vlastní konfigurace <code>tailwind.config.mjs</code>, kde budou definovány <strong>vlastní design Tokeny</strong> (Custom Theme Extension) s vlastní barevnou paletou, typografickou škálou, mezerami. Není dovoleno používat pouze výchozí přednastavené třídy Tailwindu.</li>
+<li>Při použití CSS-in-JS / Preprocesorů (SCSS): Přísná modulární izolace stylů (CSS Modules / Scoped Styles) zachovávající architekturu tokenů a systém proměnných. </li>
+</ul>
+</li>
+<li>Typová bezpečnost (TypeScript):
+<ul>
+<li>Kompletní projekt (SSG komponenty, UI komponenty i rozhraní pro JSON data) bude napsán v <strong>TypeScriptu</strong> se striktně definovanými datovými typy a rozhraními (<code>interface</code> / <code>type</code> pro Props a datové modely). </li>
+</ul>
+</li>
+<li>Testování / Automatizace:
+<ul>
+<li>Součástí projektu bude alespoň základní automatizovaný test (např. komponentový test ve Vitestu nebo End-to-End test v Playwrightu testující responzivitu či funkčnost klíčové interaktivní komponenty). </li>
+</ul>
+</li>
+</ul></div>
+            </div>
+            <div class="pb-5">
+            <div class="book_chapter pt-3" id="ch30102"><h2 class="text-center pb-5">2. Pravidla hodnocení</h2><h4>Hodnoticí rubrika</h4>
+<table style="border-collapse: collapse; border-width: 1px; border-spacing: 5px;" border="1" cellspacing="5" cellpadding="0">
+<thead>
+<tr>
+<td style="white-space: nowrap; border-width: 1px; padding: 5px;">
+<p><strong>Oblast hodnocení</strong></p>
+</td>
+<td style="white-space: normal; width: 100%; border-width: 1px; padding: 5px;">
+<p><strong>Popis kritérií</strong></p>
+</td>
+<td style="white-space: nowrap; border-width: 1px; padding: 5px;">
+<p><strong>Max. bodů</strong></p>
+</td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="border-width: 1px; padding: 5px;">
+<p>1. Komponenty a SSG</p>
+</td>
+<td style="border-width: 1px; padding: 5px;">
+<p>Var. A: Vytvořeno 5+ znovupoužitelných komponent, práce s props, <code>.map()</code> nad <code>.json</code> daty, sémantika HTML5</p>
+<p>Var. B: Integrace Astro Islands, složitější logika/stav komponent, TypeScript typování</p>
+</td>
+<td style="border-width: 1px; padding: 5px;">
+<p>5 b.</p>
+</td>
+</tr>
+<tr>
+<td style="white-space: nowrap; border-width: 1px; padding: 5px;">
+<p>2. CSS Architektura a tokeny</p>
+</td>
+<td style="border-width: 1px; padding: 5px;">
+<p>Var. A: Správné nastavení <code>@layer</code>, CSS tokeny v <code>:root</code>, BEM metodika</p>
+<p>Var. B: Vlastní konfigurace Custom Tokens (Tailwind / SCSS), modulární styling</p>
+</td>
+<td style="border-width: 1px; padding: 5px;">
+<p>5 b.</p>
+</td>
+</tr>
+<tr>
+<td style="border-width: 1px; padding: 5px;">
+<p>3. Layout a responzivita</p>
+</td>
+<td style="border-width: 1px; padding: 5px;">
+<p>Použití Flexboxu, Gridu a Container Queries <br>Plná responzivita (Mobile-First, funkční menu) <br>Vizuální konzistence a práce se stavy (<code>:hover</code>, <code>:focus-visible</code>).</p>
+</td>
+<td style="border-width: 1px; padding: 5px;">
+<p>5 b.</p>
+</td>
+</tr>
+<tr>
+<td style="white-space: nowrap; border-width: 1px; padding: 5px;">
+<p>4. Dokumentace a obhajoba</p>
+</td>
+<td style="border-width: 1px; padding: 5px;">
+<p>Vyplněná dokumentace dle šablony  <br>Schopnost studenta obhájit řešení a vysvětlit kód během 10 min</p>
+</td>
+<td style="border-width: 1px; padding: 5px;">
+<p>5 b.</p>
+</td>
+</tr>
+<tr>
+<td style="border-width: 1px; padding: 5px;">
+<p><strong>CELKEM</strong></p>
+</td>
+<td style="border-width: 1px; padding: 5px;"> </td>
+<td style="border-width: 1px; padding: 5px;">
+<p><strong>20 b.</strong></p>
+</td>
+</tr>
+</tbody>
+</table>
+<h4 class="mt-3">Struktura obhajoby</h4>
+<p>Obhajoba trvá přibližně <strong>10 minut</strong> a probíhá formou rozhovoru a živé ukázky nad kódem:</p>
+<ol>
+<li>Představení a živá ukázka (3 min): ukázka funkčního webu v prohlížeči, test responzivity v DevTools, předvedení variant komponent. </li>
+<li>Kód a architektura (4 min): ukázka CSS architektury (vrstvy, tokeny, BEM / Tailwind config) a struktury komponent s JSON daty. </li>
+<li>Dotazy vyučujícího a zhodnocení (3 min): krátký dotaz na vybraný koncept a zápis bodového hodnocení.</li>
+</ol>
+<h4>Výsledek obhajoby</h4>
+<ul type="disc">
+<li><strong>PROSPĚL/A:</strong> 12 – 20 bodů</li>
+<li><strong>NEPROSPĚL/A:</strong> 0 – 11 bodů <i>(Projekt obsahuje závažné sémantické chyby, data nejsou správně propojena, chybí požadovaná dokumentace nebo student nedokáže vysvětlit svou implementaci). </i></li>
+</ul>
+<h4>Termíny obhajoby</h4>
+<p>Termíny obhajob budou vypsány ve STAGu v rozmezí posledních dvou týdnů semestru (viz taky Důležité termíny).</p>
+<p><i> </i></p></div>
+            </div>
+    </div>
+</div></div>
+    </section>
+</div>
+<script>
+//<![CDATA[
+var require = {
+    baseUrl : 'https://kurzy.uhk.cz/lib/requirejs.php/1795143496/',
+    // We only support AMD modules with an explicit define() statement.
+    enforceDefine: true,
+    skipDataMain: true,
+    waitSeconds : 0,
+
+    paths: {
+        jquery: 'https://kurzy.uhk.cz/lib/javascript.php/1795143496/lib/jquery/jquery-3.7.1.min',
+        jqueryui: 'https://kurzy.uhk.cz/lib/javascript.php/1795143496/lib/jquery/ui-1.13.2/jquery-ui.min',
+        jqueryprivate: 'https://kurzy.uhk.cz/lib/javascript.php/1795143496/lib/requirejs/jquery-private'
+    },
+
+    // Custom jquery config map.
+    map: {
+      // '*' means all modules will get 'jqueryprivate'
+      // for their 'jquery' dependency.
+      '*': { jquery: 'jqueryprivate' },
+
+      // 'jquery-private' wants the real jQuery module
+      // though. If this line was not here, there would
+      // be an unresolvable cyclic dependency.
+      jqueryprivate: { jquery: 'jquery' }
+    }
+};
+
+//]]>
+</script>
+<script src="https://kurzy.uhk.cz/lib/javascript.php/1795143496/lib/requirejs/require.min.js"></script>
+<script>
+//<![CDATA[
+M.util.js_pending("core/first");
+require(['core/first'], function() {
+require(['core/prefetch'])
+;
+M.util.js_pending('filter_mathjaxloader/loader'); require(['filter_mathjaxloader/loader'], function(amd) {amd.configure({"mathjaxconfig":"\nMathJax.Hub.Config({\n    config: [\"Accessible.js\", \"Safe.js\"],\n    errorSettings: { message: [\"!\"] },\n    skipStartupTypeset: true,\n    messageStyle: \"none\"\n});\n","lang":"cs"}); M.util.js_complete('filter_mathjaxloader/loader');});;
+require(["media_videojs/loader"], function(loader) {
+    loader.setUp('cs');
+});;
+
+M.util.js_pending('theme_boost/loader');
+require(['theme_boost/loader'], function() {
+  M.util.js_complete('theme_boost/loader');
+});
+;
+M.util.js_pending('core/notification'); require(['core/notification'], function(amd) {amd.init(576508, []); M.util.js_complete('core/notification');});;
+M.util.js_pending('core/log'); require(['core/log'], function(amd) {amd.setConfig({"level":"warn"}); M.util.js_complete('core/log');});;
+M.util.js_pending('core/page_global'); require(['core/page_global'], function(amd) {amd.init(); M.util.js_complete('core/page_global');});;
+M.util.js_pending('core/utility'); require(['core/utility'], function(amd) {M.util.js_complete('core/utility');});;
+M.util.js_pending('core/storage_validation'); require(['core/storage_validation'], function(amd) {amd.init(1795418333); M.util.js_complete('core/storage_validation');});
+    M.util.js_complete("core/first");
+});
+//]]>
+</script>
+<script src="https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js?delayStartupUntil=configured"></script>
+<script>
+//<![CDATA[
+M.str = {"moodle":{"lastmodified":"Naposledy zm\u011bn\u011bno","name":"N\u00e1zev","error":"Chyba","info":"Informace","yes":"Ano","no":"Ne","cancel":"Zru\u0161it","confirm":"Potvrdit","areyousure":"Opravdu?","closebuttontitle":"Zav\u0159\u00edt","unknownerror":"Nezn\u00e1m\u00e1 chyba","file":"Soubor","url":"URL","collapseall":"Sbalit v\u0161e","expandall":"Rozbalit v\u0161e"},"repository":{"type":"Typ","size":"Velikost","invalidjson":"Neplatn\u00fd \u0159et\u011bzec JSON","nofilesattached":"\u017d\u00e1dn\u00e9 p\u0159ilo\u017een\u00e9 soubory","filepicker":"V\u00fdb\u011br souboru","logout":"Odhl\u00e1sit se","nofilesavailable":"\u017d\u00e1dn\u00e9 soubory nejsou dostupn\u00e9","norepositoriesavailable":"Litujeme, ale \u017e\u00e1dn\u00fd z va\u0161ich sou\u010dasn\u00fdch repozit\u00e1\u0159\u016f nem\u016f\u017ee vr\u00e1tit soubory v po\u017eadovan\u00e9m form\u00e1tu.","fileexistsdialogheader":"Soubor existuje","fileexistsdialog_editor":"Soubor s t\u00edmto jm\u00e9nem byl ji\u017e p\u0159ipojen k textu, kter\u00fd upravujete.","fileexistsdialog_filemanager":"Soubor s t\u00edmto jm\u00e9nem byl ji\u017e p\u0159ipojen","renameto":"P\u0159ejmenovat na \"{$a}\"","referencesexist":"Existuje {$a}  odkaz\u016f na tento soubor","select":"Vybrat"},"admin":{"confirmdeletecomments":"Opravdu odstranit vybran\u00e9 koment\u00e1\u0159e?","confirmation":"Potvrzen\u00ed"},"debug":{"debuginfo":"Informace o lad\u011bn\u00ed","line":"\u0158\u00e1dek","stacktrace":"Z\u00e1sobn\u00edk trasov\u00e1n\u00ed"},"langconfig":{"labelsep":": "}};
+//]]>
+</script>
+<script>
+//<![CDATA[
+(function() {M.util.help_popups.setup(Y);
+ M.util.js_pending('random6b03ecb0c44ba2'); Y.on('domready', function() { M.util.js_complete("init");  M.util.js_complete('random6b03ecb0c44ba2'); });
+})();
+//]]>
+</script>
+
+
+</body></html>
