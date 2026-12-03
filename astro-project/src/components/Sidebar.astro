@@ -14,13 +14,16 @@ const menuItems = sidebarData[0]?.data || [];
 </aside>
 
 <style>
-    .sidebar {
-        grid-area: sidebar;
-        background-color: var(--color-bg-accent);
-    }
+    @layer components {
+        .sidebar {
+            grid-area: sidebar;
+            background-color: var(--color-bg-accent);
+            --depth-padding: 0px;
+        }
 
-    .sidebar__list {
-        list-style: none;
-        padding-left: 5px;
+        .sidebar__list {
+            list-style: none;
+            padding-left: 5px;
+        }
     }
 </style>

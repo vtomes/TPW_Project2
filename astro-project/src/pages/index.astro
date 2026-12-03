@@ -13,29 +13,29 @@ import GlobalStyles from "../components/GlobalStyles.astro";
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro</title>
-		<GlobalStyles></GlobalStyles>
+		<GlobalStyles />
 	</head>
 	<body>
 		<div class="grid-layout">
-			<Header></Header>
+			<Header />
 			<Sidebar>
 				<div></div>
 			</Sidebar>
-			<MainView>
-				
-			</MainView>
+			<MainView />
 		</div>
 	</body>
 </html>
 
 <style>
-	.grid-layout {
-		height: 100dvh;
-		display: grid;
-		grid-template-columns: 200px 1fr;
-		grid-template-rows: 60px auto;
-		grid-template-areas:
-			"header header"
-			"sidebar main-view";
+	@layer base {
+		.grid-layout {
+			height: 100dvh;
+			display: grid;
+			grid-template-columns: 200px 1fr;
+			grid-template-rows: 60px auto;
+			grid-template-areas:
+				"header header"
+				"sidebar main-view";
+		}
 	}
 </style>

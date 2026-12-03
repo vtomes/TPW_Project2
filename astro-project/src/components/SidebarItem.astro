@@ -1,15 +1,25 @@
 ---
-const { value, cssClass, depth = 0 } = Astro.props;
+const { value, cssClass } = Astro.props;
 
 const isDropdown = String(cssClass).includes("item--dropdown");
 const isNormal = String(cssClass).includes("item--normal");
-
 ---
 
 <li class:list={["item", cssClass]}>
     <div class="item__grid">
-        <input type="button" value={value} class:list={["item__button", { "item__button--dropdown": isDropdown }, { "item__button--normal": isNormal }]}/>
-        <input type="button" class:list={["item__arrow", { "item__arrow--hidden": isNormal }]}/>
+        <input
+            type="button"
+            value={value}
+            class:list={[
+                "item__button",
+                { "item__button--dropdown": isDropdown },
+                { "item__button--normal": isNormal },
+            ]}
+        />
+        <input
+            type="button"
+            class:list={["item__arrow", { "hidden": isNormal }]}
+        />
     </div>
     <ul class="item__submenu">
         <slot />
@@ -17,81 +27,81 @@ const isNormal = String(cssClass).includes("item--normal");
 </li>
 
 <style>
-    .item {
-        margin-top: 5px;
-        height: auto;
-    }
+    @layer components {
+        .item {
+            margin-top: 5px;
+            height: auto;
+        }
 
-    .item__grid {
-        display: grid;
-    }
+        .item__grid {
+            display: grid;
+        }
 
-    .item__grid > * {
-        grid-row-start: 1;
-        grid-column-start: 1;
-    }
+        .item__grid > * {
+            grid-row-start: 1;
+            grid-column-start: 1;
+        }
 
-    .item__button {
-        border-radius: 5px;
-        border: 1px solid var(--color-border);
-        background-color: var(--color-primary);
-        margin-right: 3px;
-        height: 25px;
-        text-align: left;
-        padding-left: 5px;
-        font-size: medium;
-        color: var(--color-text-inverse);
-    }
-x
-    .item__button--normal:hover {
-        background-color: var(--color-primary-light);
-    }
+        .item__button {
+            border-radius: 5px;
+            border: 1px solid var(--color-border);
+            background-color: var(--color-primary);
+            margin-right: 3px;
+            height: 25px;
+            text-align: left;
+            padding-left: calc(5px + var(--depth-padding));
+            font-size: medium;
+            color: var(--color-text-inverse);
+        }
 
-    .item__arrow--hidden {
-        display: none;
-    }
+        .item__button--normal:hover {
+            background-color: var(--color-primary-light);
+        }
 
-    .item__button--dropdown {
-        border-radius: 5px;
-        border: 1px solid var(--color-border);
-        background-color: var(--color-primary-dark);
-        height: 25px;
-        margin-right: 3px;
-        text-align: left;
-        padding-left: 5px;
-        font-size: large;
-        font-weight: bold;
-        color: var(--color-text-inverse);
-    }
+        .item__button--dropdown {
+            border-radius: 5px;
+            border: 1px solid var(--color-border);
+            background-color: var(--color-primary-dark);
+            height: 25px;
+            margin-right: 3px;
+            text-align: left;
+            padding-left: calc(5px + var(--depth-padding));
+            font-size: large;
+            font-weight: bold;
+            color: var(--color-text-inverse);
+        }
 
-    .item__arrow {
-        background-image: url("/arrow.png");
-        background-size: cover;
-        background-color: transparent;
-        border: none;
-        height: 18px;
-        width: 18px;
-        justify-self: end;
-        align-self: center;
-        margin-right: 5%;
-    }
+        .item__arrow {
+            background-image: url("/arrow.png");
+            background-size: cover;
+            background-color: transparent;
+            border: none;
+            height: 18px;
+            width: 18px;
+            justify-self: end;
+            align-self: center;
+            margin-right: 5%;
+        }
 
-    .item__arrow--rotated {
-        rotate: 90deg;
-    }
+        .item__arrow--rotated {
+            rotate: 90deg;
+        }
 
-    .item__arrow:hover {
-        background-image: url("/arrow_white.png");
-    }
+        .item__arrow:hover {
+            background-image: url("/arrow_white.png");
+        }
 
-    .item__submenu {
-        padding-left: 8px;
-        display: none;
-    }
+        .item__submenu {
+            display: none;
+            --depth-padding: calc(var(--parent-padding, 0px) + 12px);
+            --parent-padding: var(--depth-padding);
+        }
 
-    .item__submenu--open {
-        display: block;
+        .item__submenu--open {
+            display: block;
+        }
     }
+    
 </style>
 
 <script>
