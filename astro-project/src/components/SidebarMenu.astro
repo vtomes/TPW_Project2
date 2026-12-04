@@ -10,9 +10,10 @@ interface MenuItem {
 
 interface Props {
     items: MenuItem[];
+    depth?: number;
 }
 
-const { items } = Astro.props;
+const { items, depth = 0 } = Astro.props;
 
 ---
 
@@ -20,10 +21,12 @@ const { items } = Astro.props;
     <SidebarItem
         value={item.title}
         cssClass={"item--" + item.type}
+        depth={depth}
     >
         {item.children && item.children.length > 0 && (
             <SidebarMenu
                 items={item.children}
+                depth={depth + 1}
             />
         )}
     </SidebarItem>

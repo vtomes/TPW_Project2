@@ -1,0 +1,45 @@
+---
+import Header from "../components/Header.astro";
+import Sidebar from "../components/Sidebar.astro";
+import MainView from "../components/MainView.astro";
+import GlobalStyles from "../components/GlobalStyles.astro";
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Astro</title>
+		<GlobalStyles />
+	</head>
+	<body>
+		<div class="grid-layout">
+			<Header />
+			<Sidebar>
+				<div></div>
+			</Sidebar>
+			<MainView>
+				<slot />
+			</MainView>
+		</div>
+	</body>
+</html>
+
+<style>
+	@layer reset, tokens, base, components, utilities;
+
+	@layer base {
+		.grid-layout {
+			height: 100dvh;
+			display: grid;
+			grid-template-columns: 200px 1fr;
+			grid-template-rows: 60px auto;
+			grid-template-areas:
+				"header header"
+				"sidebar main-view";
+		}
+	}
+</style>

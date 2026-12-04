@@ -1,8 +1,10 @@
 ---
-const { value, cssClass } = Astro.props;
+const { value, cssClass, depth = 0 } = Astro.props;
 
 const isDropdown = String(cssClass).includes("item--dropdown");
 const isNormal = String(cssClass).includes("item--normal");
+
+const marginLeft = depth * 12;
 ---
 
 <li class:list={["item", cssClass]}>
@@ -10,6 +12,7 @@ const isNormal = String(cssClass).includes("item--normal");
         <input
             type="button"
             value={value}
+            style={`margin-left: ${marginLeft}px;`}
             class:list={[
                 "item__button",
                 { "item__button--dropdown": isDropdown },
@@ -27,9 +30,11 @@ const isNormal = String(cssClass).includes("item--normal");
 </li>
 
 <style>
+    @layer reset, tokens, base, components, utilities;
+
     @layer components {
         .item {
-            margin-top: 5px;
+            margin-top: 1%;
             height: auto;
         }
 
@@ -49,7 +54,7 @@ const isNormal = String(cssClass).includes("item--normal");
             margin-right: 3px;
             height: 25px;
             text-align: left;
-            padding-left: calc(5px + var(--depth-padding));
+            padding-left: 5px;
             font-size: medium;
             color: var(--color-text-inverse);
         }
@@ -65,7 +70,7 @@ const isNormal = String(cssClass).includes("item--normal");
             height: 25px;
             margin-right: 3px;
             text-align: left;
-            padding-left: calc(5px + var(--depth-padding));
+            padding-left: 5px;
             font-size: large;
             font-weight: bold;
             color: var(--color-text-inverse);
@@ -93,8 +98,6 @@ const isNormal = String(cssClass).includes("item--normal");
 
         .item__submenu {
             display: none;
-            --depth-padding: calc(var(--parent-padding, 0px) + 12px);
-            --parent-padding: var(--depth-padding);
         }
 
         .item__submenu--open {

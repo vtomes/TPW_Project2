@@ -3,22 +3,22 @@
         "title": "Cars",
         "type": "dropdown",
         "children": [
-            { "title": "Porsche 911", "type": "normal" },
-            { "title": "Ford GT", "type": "normal" },
-            { "title": "Ferrari F40", "type": "normal" },
-            { "title": "Lancia Delta", "type": "normal" },
+            { "title": "Porsche 911", "type": "normal", "url": "/content/porsche_911" },
+            { "title": "Ford GT", "type": "normal", "url": "/content/ford_gt" },
+            { "title": "Ferrari F40", "type": "normal", "url": "/content/ferrari_f40" },
+            { "title": "Lancia Delta", "type": "normal", "url": "/content/lancia_delta" },
             {
                 "title": "Economy cars",
                 "type": "dropdown",
                 "children": [
-                    { "title": "Ford Ka", "type": "normal" },
-                    { "title": "Ford Fiesta", "type": "normal" },
+                    { "title": "Ford Ka", "type": "normal", "url": "/content/ford_ka" },
+                    { "title": "Ford Fiesta", "type": "normal", "url": "/content/ford_fiesta" },
                     {
                         "title": "Japanese",
                         "type": "dropdown",
                         "children": [
-                            { "title": "Suzuki Swift", "type": "normal" },
-                            { "title": "Honda Fit", "type": "normal" }
+                            { "title": "Suzuki Swift", "type": "normal", "url": "/content/suzuki_swift" },
+                            { "title": "Honda Fit", "type": "normal", "url": "/content/honda_fit" }
                         ]
                     }
                 ]
@@ -29,9 +29,9 @@
         "title": "Motorcycles",
         "type": "dropdown",
         "children": [
-            { "title": "Suzuki Hayabusa", "type": "normal" },
-            { "title": "Kawasaki Ninja H2R", "type": "normal" },
-            { "title": "Honda Goldwing", "type": "normal" }
+            { "title": "Suzuki Hayabusa", "type": "normal", "url": "/content/suzuki_hayabusa" },
+            { "title": "Kawasaki Ninja H2R", "type": "normal", "url": "/content/kawasaki_ninja_h2r" },
+            { "title": "Honda Goldwing", "type": "normal", "url": "/content/honda_goldwing" }
         ]
     }
 ]
