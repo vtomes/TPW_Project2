@@ -12,14 +12,13 @@ import GlobalStyles from "../components/GlobalStyles.astro";
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>Petrolwiki - browse</title>
 		<GlobalStyles />
 	</head>
 	<body>
 		<div class="grid-layout">
-			<Header />
+			<Header variant="browse"/>
 			<Sidebar>
-				<div></div>
 			</Sidebar>
 			<MainView>
 				<slot />
@@ -33,13 +32,22 @@ import GlobalStyles from "../components/GlobalStyles.astro";
 
 	@layer base {
 		.grid-layout {
-			height: 100dvh;
-			display: grid;
-			grid-template-columns: 200px 1fr;
-			grid-template-rows: 60px auto;
-			grid-template-areas:
-				"header header"
-				"sidebar main-view";
+				height: 100dvh;
+				display: grid;
+				grid-template-columns: 1fr;
+				grid-template-rows: 60px auto;
+				grid-template-areas:
+					"header"
+					"main-view";
+			}
+
+		@media (min-width: 768px) {
+			.grid-layout {
+				grid-template-columns: auto 1fr;
+				grid-template-areas:
+					"header header"
+					"sidebar main-view";
+			}
 		}
 	}
 </style>

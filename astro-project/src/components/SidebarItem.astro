@@ -1,5 +1,5 @@
 ---
-const { value, cssClass, depth = 0 } = Astro.props;
+const { value, cssClass, url, depth = 0 } = Astro.props;
 
 const isDropdown = String(cssClass).includes("item--dropdown");
 const isNormal = String(cssClass).includes("item--normal");
@@ -8,11 +8,12 @@ const marginLeft = depth * 12;
 ---
 
 <li class:list={["item", cssClass]}>
-    <div class="item__grid">
+    <span class="item__grid">
         <input
             type="button"
             value={value}
             style={`margin-left: ${marginLeft}px;`}
+            data-url={url}
             class:list={[
                 "item__button",
                 { "item__button--dropdown": isDropdown },
@@ -22,8 +23,9 @@ const marginLeft = depth * 12;
         <input
             type="button"
             class:list={["item__arrow", { "hidden": isNormal }]}
+            value="arrow"
         />
-    </div>
+    </span>
     <ul class="item__submenu">
         <slot />
     </ul>
@@ -86,6 +88,8 @@ const marginLeft = depth * 12;
             justify-self: end;
             align-self: center;
             margin-right: 5%;
+            color: transparent;
+            user-select: none;
         }
 
         .item__arrow--rotated {
@@ -114,6 +118,17 @@ const marginLeft = depth * 12;
             toggleSubmenu(arrow);
             arrow.classList.toggle("item__arrow--rotated");
         });
+    }
+
+    const normalButtons = document.querySelectorAll(".item__button--normal");
+    for (const button of normalButtons) {
+        button.addEventListener("click", function (event) {
+            const target = event.target as HTMLElement;
+            const destinationURL = target.getAttribute("data-url");
+            if (destinationURL) {
+                window.location.href = destinationURL;
+            }
+        })
     }
 
     function toggleSubmenu(arrow: Element) {

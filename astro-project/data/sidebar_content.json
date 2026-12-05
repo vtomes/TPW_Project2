@@ -4,7 +4,7 @@
         "type": "dropdown",
         "children": [
             { "title": "Porsche 911", "type": "normal", "url": "/content/porsche_911" },
-            { "title": "Ford GT", "type": "normal", "url": "/content/ford_gt" },
+            { "title": "Ford GT40", "type": "normal", "url": "/content/ford_gt40" },
             { "title": "Ferrari F40", "type": "normal", "url": "/content/ferrari_f40" },
             { "title": "Lancia Delta", "type": "normal", "url": "/content/lancia_delta" },
             {

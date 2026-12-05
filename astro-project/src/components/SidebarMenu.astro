@@ -5,6 +5,7 @@ import SidebarMenu from "./SidebarMenu.astro";
 interface MenuItem {
     title: string;
     type: "normal" | "dropdown";
+    url: string;
     children?: MenuItem[];
 }
 
@@ -22,6 +23,7 @@ const { items, depth = 0 } = Astro.props;
         value={item.title}
         cssClass={"item--" + item.type}
         depth={depth}
+        url={item.url}
     >
         {item.children && item.children.length > 0 && (
             <SidebarMenu

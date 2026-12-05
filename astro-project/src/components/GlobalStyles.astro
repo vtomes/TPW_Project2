@@ -10,6 +10,13 @@
 		}
 	}
 
+	@layer base {
+		*:focus-visible {
+			outline: 3px solid yellow;
+			outline-offset: 3px;
+		}
+	}
+
 	@layer utilities {
 		.text-center {
 			text-align: center;
@@ -31,23 +38,15 @@
 
 			/* Color Palette */
 			--color-primary: #33597c;
-			--color-primary-dark: #2e4c68;
-			--color-primary-light: #6786a3;
-			--color-accent: #bd3939;
-
-			/* Neutrals (Backgrounds) */
-			--color-bg-main: #f4f4f4;
-			--color-bg-accent: #d3d3d3;
-			--color-bg-header: #1a2e3f;
-
-			/* Text Colors */
-			--color-text-main: #333333;
+			--color-primary-dark: #28445e;
+			--color-secondary: #427c5f;
+			--color-button: #394753;
+			--color-button-light: #638dce;
+			--color-border: #000000b6;
 			--color-text-inverse: #ffffff;
-			--color-text-muted: #666666;
+			--color-bg-main: #f4f4f4;
 
-			/* UI Elements */
-			--color-border: #cccccc;
-			--color-focus: #ff9900;
+			--border-standard: 2px solid var(--color-border);
 		}
 	}
 </style>

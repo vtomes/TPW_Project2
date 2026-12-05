@@ -1,9 +1,28 @@
 ---
+import Button from "../components/Button.astro";
+
+const { variant } = Astro.props;
+const isBrowse = String(variant).includes("browse");
 ---
 
 <header class="header">
-    <h2 class="header__title">Petrolwiki</h2>
-    <img src="/placeholder.png" alt="" class="header__logo" />
+    <nav class="header__left">
+        <input
+            type="button"
+            value="Open sidebar"
+            aria-label="Toggle navigation menu"
+            id="header__hamburger"
+            class:list={[
+                "header__left__hamburger",
+                { "hidden": !isBrowse }
+            ]}
+        >
+        <Button variant="nav" text="Browse" destination="/browse"></Button>
+        <Button variant="nav" text="Featured" destination="/featured"></Button>
+    </nav>
+    <div class="header__center">
+        <a href="/" class="header__center__title"><h2>Petrolwiki</h2></a>
+    </div>
 </header>
 
 <style>
@@ -11,20 +30,53 @@
 
     @layer components {
         .header {
+            height: 60px;
             display: flex;
             justify-content: space-between;
             align-items: center;
             grid-area: header;
             background-color: var(--color-primary);
+            color: var(--color-text-inverse);
+            padding-right: 15px;
         }
 
-        .header__title {
+        .header__left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding-left: 10px;
+        }
+
+        .header__center {
+            display: flex;
+            align-items: center;
+        }
+
+        .header__center__title {
             margin-left: 30px;
+            text-decoration: none;
+            color: var(--color-text-inverse);
         }
 
-        .header__logo {
-            height: 50px;
-            margin-right: 30px;
+         .header__left__hamburger {
+            width: 30px;
+            height: 30px;
+            border: none;
+            background-image: url("/hamburger-dark.svg");
+            background-size: cover;
+            border-radius: 10%;
+            color: transparent;
+            user-select: none;
         }
     }
+
+   
 </style>
+
+<script>
+    const button = document.getElementById("header__hamburger");
+    const sidebar = document.getElementById("sidebar");
+    button?.addEventListener("click", function () {
+        sidebar?.classList.toggle("hidden");
+    })
+</script>

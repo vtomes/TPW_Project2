@@ -1,0 +1,74 @@
+---
+import GlobalStyles from "../components/GlobalStyles.astro";
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Petrolwiki - Main Menu</title>
+		<GlobalStyles />
+	</head>
+	<body>
+		<div class="container">
+			<h1 class="container__title">Petrolwiki</h1>
+			<nav class="container__selector">
+				<slot />
+			</nav>
+		</div>
+	</body>
+</html>
+
+<style>
+	@layer reset, tokens, base, components, utilities;
+
+	@layer base {
+		body {
+			background-color: var(--color-primary);
+		}
+	}
+
+	@layer components {
+		.container {
+			height: 100dvh;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+		}
+
+		.container__title {
+			color: var(--color-text-inverse);
+			margin-bottom: 15px;
+			font-size: 3rem;
+		}
+
+		.container__selector {
+			border-radius: 20px;
+			display: flex;
+			flex-direction: column;
+			align-items: center;
+			gap: 15px;
+		}
+
+		@media (min-width: 768px) {
+			.container__title {
+					color: var(--color-text-inverse);
+					margin-bottom: 30px;
+					font-size: 4rem;
+				}
+
+			.container__selector {
+					width: 530px;
+					height: 300px;
+					display: flex;
+					flex-direction: row;
+					justify-content: space-between;
+					align-items: flex-start;
+				}
+		}
+	}
+</style>

@@ -1,0 +1,62 @@
+---
+const { text, variant, destination } = Astro.props;
+const isLarge = String(variant).includes("large");
+const isCard = String(variant).includes("card");
+const isNav = String(variant).includes("nav");
+---
+<a
+    href={destination}
+    class:list={[
+        "button",
+        { "button--card": isCard },
+        { "button--large": isLarge },
+        { "button--nav": isNav }
+    ]}
+>{text}</a>
+
+<style>
+    @layer reset, tokens, base, components, utilities;
+
+    @layer components {
+        .button {
+            border: none;
+            background-color: var(--color-button-light);
+            text-align: center;
+            align-content: center;
+            text-decoration: none;
+            color: black;
+        }
+
+        .button:hover {
+            opacity: 80%;
+        }
+
+        .button--large {
+            width: 250px;
+            height: 250px;
+            border-radius: 15px;
+            font-size: 3rem;
+        }
+
+        .button--card {
+            height: 50px;
+            border-radius: 5px;
+            background-color: var(--color-button);
+            color: var(--color-text-inverse);
+            font-weight: bold;
+            font-size: large;
+        }
+
+        .button--nav {
+            height: 30px;
+            border-radius: 5px;
+            color: var(--color-text-inverse);
+            font-weight: bold;
+            padding-left: 3px;
+            padding-right: 3px;
+        }
+    }
+
+    
+
+</style>

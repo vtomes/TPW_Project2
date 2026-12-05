@@ -1,0 +1,39 @@
+---
+import LayoutCommon from "../layouts/LayoutCommon.astro";
+import Card from "../components/Card.astro";
+---
+
+<LayoutCommon>
+    <main class="featured-main">
+        <Card vehicle="Suzuki Swift"></Card>
+        <Card vehicle="Ford GT40"></Card>
+        <Card vehicle="Ferrari F40"></Card>
+        <Card vehicle="Honda Fit"></Card>
+        <Card vehicle="Lancia Delta"></Card>
+    </main>
+</LayoutCommon>
+
+<style>
+    @layer reset, tokens, base, components, utilities;
+
+    @layer base {
+        .featured-main {
+            display: flex;
+            justify-content: left;
+            align-items: flex-start;
+            padding-top: 30px;
+            padding-left: 30px;
+            gap: 20px;
+            flex-wrap: wrap;
+            container-type: inline-size;
+        }
+
+        @container (max-width: 600px) {
+            .featured-main {
+                flex-direction: column;
+                flex-wrap: nowrap;
+                padding-left: 5px;
+            }
+        }
+    }
+</style>

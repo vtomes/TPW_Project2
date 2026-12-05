@@ -1,7 +1,9 @@
 ---
-import Layout from "../layouts/Layout.astro";
+import LayoutLanding from "../layouts/LayoutLanding.astro";
+import Button from "../components/Button.astro"
 ---
 
-<Layout>
-	
-</Layout>
+<LayoutLanding>
+    <Button text="Browse" variant="large" destination="/browse"></Button>
+    <Button text="Featured" variant="large" destination="/featured"></Button>
+</LayoutLanding>

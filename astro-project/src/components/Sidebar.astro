@@ -6,11 +6,13 @@ const sidebarData = await getCollection("sidebar");
 const menuItems = sidebarData[0]?.data || [];
 ---
 
-<aside class="sidebar">
-    <ul class="sidebar__list">
-        <SidebarMenu items={menuItems} />
-        <slot />
-    </ul>
+<aside class="sidebar" id="sidebar">
+    <nav>
+        <ul class="sidebar__list">
+            <SidebarMenu items={menuItems} />
+            <slot />
+        </ul>
+    </nav>
 </aside>
 
 <style>
@@ -18,13 +20,37 @@ const menuItems = sidebarData[0]?.data || [];
 
     @layer components {
         .sidebar {
-            grid-area: sidebar;
-            background-color: var(--color-bg-accent);
-            padding-left: 5px;
+                background-color: #cac9c9;
+                padding-left: 5px;
+                width: 200px;
+                position: absolute;
+                top: 60px;
+                left: -200px;
+                height: 100dvh;
+                z-index: 10;
+                transition: left 0.3s ease;
+            }
+        
+        .sidebar:not(.hiddem) {
+            left: 0;
         }
 
         .sidebar__list {
-            list-style: none;
+                list-style: none;
+            }
+
+        @media (min-width: 768px) {
+            .sidebar {
+                position: static;
+                grid-area: sidebar;
+                height: auto;
+            }
+
+            .sidebar__list {
+                list-style: none;
+            }
         }
     }
 </style>
+
+
